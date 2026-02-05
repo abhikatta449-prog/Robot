@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:05:50.734176" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Multiplewindows" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\multiplewindows.robot">
+<test id="s1-s1-t1" name="Handle Multiple Windows" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:51.184134" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com/windows'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-05T09:05:51.182736" elapsed="4.482709"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-05T09:05:55.666180" elapsed="0.049615"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:55.717643" level="INFO">Clicking link 'Click Here'.</msg>
+<arg>Click Here</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:05:55.716298" elapsed="0.423434"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:56.141971" level="INFO">Clicking link 'Click Here'.</msg>
+<arg>Click Here</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:05:56.140471" elapsed="0.325944"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:56.467872" level="INFO">Clicking link 'Click Here'.</msg>
+<arg>Click Here</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:05:56.466952" elapsed="0.299676"/>
+</kw>
+<kw name="Get Window Handles" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:56.881728" level="INFO">${all_windows} = ['24DA6EBC1ED548C48748706FF3612EDB', '1CFA808E0DC74B0FD7FBDA77437D578E', '1DAE644352310EBD051CC2BAFF232984', 'C6D3965237B97F7D4D5F96F9079A9B24']</msg>
+<var>${all_windows}</var>
+<doc>Returns all child window handles of the selected browser as a list.</doc>
+<status status="PASS" start="2026-02-05T09:05:56.767374" elapsed="0.114515"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>All windows: ${all_windows}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:05:56.882421" elapsed="0.002244"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>5</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-02-05T09:05:56.885242" elapsed="0.001000"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Switch Window" owner="SeleniumLibrary">
+<arg>${all_windows}[${i}]</arg>
+<doc>Switches to browser window matching ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:05:56.890187" elapsed="46.427644"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:06:55.300825" level="INFO">${text} = New Window</msg>
+<var>${text}</var>
+<arg>xpath=//h3</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:06:43.318852" elapsed="11.982123"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text in window ${i}: ${text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:55.301430" elapsed="0.001518"/>
+</kw>
+<kw name="Close Window" owner="SeleniumLibrary">
+<doc>Closes currently opened and selected browser window/tab.</doc>
+<status status="PASS" start="2026-02-05T09:06:55.303306" elapsed="5.049214"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-02-05T09:05:56.887630" elapsed="63.465274"/>
+</iter>
+<iter>
+<kw name="Switch Window" owner="SeleniumLibrary">
+<arg>${all_windows}[${i}]</arg>
+<doc>Switches to browser window matching ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:07:00.354287" elapsed="35.133987"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:07:45.567494" level="INFO">${text} = New Window</msg>
+<var>${text}</var>
+<arg>xpath=//h3</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:07:35.489196" elapsed="10.078489"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text in window ${i}: ${text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:07:45.568204" elapsed="0.001517"/>
+</kw>
+<kw name="Close Window" owner="SeleniumLibrary">
+<doc>Closes currently opened and selected browser window/tab.</doc>
+<status status="PASS" start="2026-02-05T09:07:45.570038" elapsed="5.042725"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-02-05T09:07:00.353490" elapsed="50.259543"/>
+</iter>
+<iter>
+<kw name="Switch Window" owner="SeleniumLibrary">
+<arg>${all_windows}[${i}]</arg>
+<doc>Switches to browser window matching ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:07:50.614521" elapsed="35.158426"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:08:36.023353" level="INFO">${text} = New Window</msg>
+<var>${text}</var>
+<arg>xpath=//h3</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:08:25.773579" elapsed="10.249891"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text in window ${i}: ${text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:08:36.023857" elapsed="0.001241"/>
+</kw>
+<kw name="Close Window" owner="SeleniumLibrary">
+<doc>Closes currently opened and selected browser window/tab.</doc>
+<status status="PASS" start="2026-02-05T09:08:36.025521" elapsed="5.100060"/>
+</kw>
+<var name="${i}">3</var>
+<status status="PASS" start="2026-02-05T09:07:50.613555" elapsed="50.512429"/>
+</iter>
+<var>${i}</var>
+<value>1</value>
+<value>4</value>
+<status status="PASS" start="2026-02-05T09:05:56.886569" elapsed="164.239609"/>
+</for>
+<kw name="Switch Window" owner="SeleniumLibrary">
+<arg>${all_windows}[0]</arg>
+<doc>Switches to browser window matching ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:08:41.126726" elapsed="10.215872"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:09:01.882390" level="INFO">${original_text} = Opening a new window</msg>
+<var>${original_text}</var>
+<arg>xpath=//h3</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:08:51.345321" elapsed="10.537210"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text in original window: ${original_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:09:01.882963" elapsed="0.002416"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-05T09:09:01.886026" elapsed="7.262875"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:05:51.180777" elapsed="197.969209"/>
+</test>
+<status status="PASS" start="2026-02-05T09:05:50.833923" elapsed="198.317033"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:05:50.773534" elapsed="198.378606"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Multiplewindows" id="s1-s1" pass="1" fail="0" skip="0">Suites.Multiplewindows</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

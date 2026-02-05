@@ -1,0 +1,24 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.Demo                                                                   
+==============================================================================
+SampleTest                                                              
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\demo.robot:12
+    T:  SampleTest    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\demo.robot:14
+      Click Link    xpath://a[normalize-space()='Basic Auth']
+______________________________________________________________________________
+| FAIL |
+Link with locator 'xpath://a[normalize-space()='Basic Auth']' not found.
+------------------------------------------------------------------------------
+Suites.Demo                                                           | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Suites                                                                | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\7\output.xml

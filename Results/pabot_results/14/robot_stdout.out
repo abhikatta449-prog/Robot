@@ -1,0 +1,25 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.LoginTest                                                              
+==============================================================================
+  
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\LoginTest.robot:6
+      Setup Browser    
+______________________________________________________________________________
+Login Test                                                            | FAIL |
+Parent suite setup failed:
+No keyword with name 'Setup Browser' found.
+------------------------------------------------------------------------------
+Suites.LoginTest                                                      | FAIL |
+Suite setup failed:
+No keyword with name 'Setup Browser' found.
+
+1 test, 0 passed, 1 failed
+==============================================================================
+Suites                                                                | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\14\output.xml

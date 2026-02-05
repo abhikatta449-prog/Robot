@@ -1,0 +1,692 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-01-31T09:56:21.883130" rpa="false" schemaversion="5">
+<suite id="s1" name="Datadriven" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\datadriven.robot">
+<test id="s1-t1" name="Login All Users" line="10">
+<kw name="Open Workbook" owner="RPA.Excel.Files">
+<msg time="2026-01-31T09:56:22.878326" level="INFO">Opened workbook: &lt;RPA.Excel.Files.XlsxWorkbook object at 0x000002915385B4D0&gt;</msg>
+<arg>${EXCEL_PATH}</arg>
+<doc>Open an existing Excel workbook.</doc>
+<status status="PASS" start="2026-01-31T09:56:22.868309" elapsed="0.010237"/>
+</kw>
+<kw name="Read Worksheet As Table" owner="RPA.Excel.Files">
+<msg time="2026-01-31T09:56:22.880362" level="INFO">Created table: Table(columns=['username', 'password'], rows=4)</msg>
+<msg time="2026-01-31T09:56:22.880726" level="INFO">${rows} = Table(columns=['username', 'password'], rows=4)</msg>
+<var>${rows}</var>
+<arg>header=True</arg>
+<doc>Read the contents of a worksheet into a Table container. Allows
+sorting/filtering/manipulating using the ``RPA.Tables`` library.</doc>
+<status status="PASS" start="2026-01-31T09:56:22.879333" elapsed="0.001456"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Login With Credentials" owner="LoginKeywords">
+<kw name="Open Login Page" owner="LoginKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:22.885087" level="INFO">Opening browser 'chrome' to base url 'https://practicetestautomation.com/practice-test-login/'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-31T09:56:22.884682" elapsed="3.504491"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-31T09:56:26.389935" elapsed="0.071525"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:22.884169" elapsed="3.577947"/>
+</kw>
+<kw name="Enter Credentials" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//input[@id='username']</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-31T09:56:26.464500" elapsed="0.083034"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:26.549200" level="INFO">Typing text 'student' into text field 'xpath=//input[@id='username']'.</msg>
+<arg>xpath=//input[@id='username']</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:26.548126" elapsed="0.272609"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:26.821859" level="INFO">Typing text 'Password123' into text field 'xpath=//input[@id='password']'.</msg>
+<arg>xpath=//input[@id='password']</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:26.821176" elapsed="0.211478"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2026-01-31T09:56:26.462954" elapsed="0.570064"/>
+</kw>
+<kw name="Click Submit Button" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="submit"]</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-31T09:56:27.034599" elapsed="0.041892"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="submit"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-31T09:56:27.076906" elapsed="0.054228"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:27.132197" level="INFO">Clicking element 'xpath=//*[@id="submit"]'.</msg>
+<arg>xpath=//*[@id="submit"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:27.131569" elapsed="0.705693"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-31T09:56:29.839688" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-31T09:56:27.837711" elapsed="2.002324"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:27.033608" elapsed="2.806727"/>
+</kw>
+<kw name="Capture Login Screenshot" owner="LoginKeywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:30.083924" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="student_login.png"&gt;&lt;img src="student_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${username}_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-01-31T09:56:29.841816" elapsed="0.242445"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:29.840864" elapsed="0.243771"/>
+</kw>
+<kw name="Assert Login Title" owner="LoginKeywords">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:30.104094" level="INFO">Page title is 'Logged In Successfully | Practice Test Automation'.</msg>
+<arg>Logged In Successfully | Practice Test Automation</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.089567" elapsed="0.014782"/>
+</kw>
+<msg time="2026-01-31T09:56:30.104755" level="INFO">${login_success} = True</msg>
+<var>${login_success}</var>
+<arg>Title Should Be</arg>
+<arg>Logged In Successfully | Practice Test Automation</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.086474" elapsed="0.018364"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Login succeeded for user: ${username}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.106303" elapsed="0.001194"/>
+</kw>
+<arg>${login_success}</arg>
+<arg>Log To Console</arg>
+<arg>Login succeeded for user: ${username}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.105281" elapsed="0.002432"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-01-31T09:56:30.108095" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<arg>${login_success}</arg>
+<arg>Log To Console</arg>
+<arg>Login failed for user: ${username}</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-01-31T09:56:30.108010" elapsed="0.001920"/>
+</kw>
+<return>
+<value>${login_success}</value>
+<status status="PASS" start="2026-01-31T09:56:30.110147" elapsed="0.000155"/>
+</return>
+<msg time="2026-01-31T09:56:30.110797" level="INFO">${login_success} = True</msg>
+<var>${login_success}</var>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:30.085368" elapsed="0.025592"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Logout Safely" owner="LoginKeywords">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:30.143259" level="INFO">Current page contains element 'xpath=//a[text()='Log out']'.</msg>
+<arg>xpath=//a[text()='Log out']</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.114751" elapsed="0.028762"/>
+</kw>
+<msg time="2026-01-31T09:56:30.143871" level="INFO">${logout_exists} = True</msg>
+<var>${logout_exists}</var>
+<arg>Page Should Contain Element</arg>
+<arg>xpath=//a[text()='Log out']</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.113855" elapsed="0.030096"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:30.146309" level="INFO">Clicking element 'xpath=//a[text()='Log out']'.</msg>
+<arg>xpath=//a[text()='Log out']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.145845" elapsed="0.444974"/>
+</kw>
+<arg>${logout_exists}</arg>
+<arg>Click Element</arg>
+<arg>xpath=//a[text()='Log out']</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.144785" elapsed="0.446327"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-31T09:56:31.592850" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.591516" elapsed="1.001570"/>
+</kw>
+<kw name="Capture Logout Screenshot" owner="LoginKeywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:31.782393" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="student_after_logout.png"&gt;&lt;img src="student_after_logout.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${username}_after_logout.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-01-31T09:56:31.594238" elapsed="0.188455"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:31.593553" elapsed="0.189417"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-31T09:56:31.783345" elapsed="2.322993"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:30.112904" elapsed="3.993659"/>
+</kw>
+<arg>${login_success}</arg>
+<arg>Logout Safely</arg>
+<arg>${username}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:30.111458" elapsed="3.995215"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-01-31T09:56:34.106999" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<arg>${login_success}</arg>
+<arg>Close Browser</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-01-31T09:56:34.106927" elapsed="0.001997"/>
+</kw>
+<arg>${row['username']}</arg>
+<arg>${row['password']}</arg>
+<status status="PASS" start="2026-01-31T09:56:22.882283" elapsed="11.226813"/>
+</kw>
+<var name="${row}">{'username': 'student', 'password': 'Password123'}</var>
+<status status="PASS" start="2026-01-31T09:56:22.881918" elapsed="11.227266"/>
+</iter>
+<iter>
+<kw name="Login With Credentials" owner="LoginKeywords">
+<kw name="Open Login Page" owner="LoginKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:34.112086" level="INFO">Opening browser 'chrome' to base url 'https://practicetestautomation.com/practice-test-login/'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-31T09:56:34.111730" elapsed="2.253733"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-31T09:56:36.366052" elapsed="0.078638"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:34.111269" elapsed="2.333673"/>
+</kw>
+<kw name="Enter Credentials" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//input[@id='username']</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-31T09:56:36.447178" elapsed="0.082248"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:36.530832" level="INFO">Typing text 'student' into text field 'xpath=//input[@id='username']'.</msg>
+<arg>xpath=//input[@id='username']</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:36.530056" elapsed="0.277080"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:36.808160" level="INFO">Typing text 'wrongpass' into text field 'xpath=//input[@id='password']'.</msg>
+<arg>xpath=//input[@id='password']</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:36.807575" elapsed="0.181646"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2026-01-31T09:56:36.445412" elapsed="0.544168"/>
+</kw>
+<kw name="Click Submit Button" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="submit"]</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-31T09:56:36.991032" elapsed="0.040084"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="submit"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-31T09:56:37.031657" elapsed="0.055585"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:37.088267" level="INFO">Clicking element 'xpath=//*[@id="submit"]'.</msg>
+<arg>xpath=//*[@id="submit"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:37.087727" elapsed="0.126649"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-31T09:56:39.215857" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-31T09:56:37.214758" elapsed="2.001326"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:36.990227" elapsed="2.226069"/>
+</kw>
+<kw name="Capture Login Screenshot" owner="LoginKeywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:39.466042" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="student_login.png"&gt;&lt;img src="student_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${username}_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-01-31T09:56:39.217368" elapsed="0.248926"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:39.216676" elapsed="0.249864"/>
+</kw>
+<kw name="Assert Login Title" owner="LoginKeywords">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:39.697781" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-86.png"&gt;&lt;img src="selenium-screenshot-86.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-01-31T09:56:39.698183" level="FAIL">Title should have been 'Logged In Successfully | Practice Test Automation' but was 'Test Login | Practice Test Automation'.</msg>
+<arg>Logged In Successfully | Practice Test Automation</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="FAIL" start="2026-01-31T09:56:39.468477" elapsed="0.236476">Title should have been 'Logged In Successfully | Practice Test Automation' but was 'Test Login | Practice Test Automation'.</status>
+</kw>
+<msg time="2026-01-31T09:56:39.705319" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Title Should Be</arg>
+<arg>Logged In Successfully | Practice Test Automation</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-01-31T09:56:39.467783" elapsed="0.237611"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${login_success}</arg>
+<arg>Log To Console</arg>
+<arg>Login succeeded for user: ${username}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:39.705989" elapsed="0.000764"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-01-31T09:56:39.707105" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Login failed for user: ${username}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-31T09:56:39.709122" elapsed="0.001036"/>
+</kw>
+<arg>${login_success}</arg>
+<arg>Log To Console</arg>
+<arg>Login failed for user: ${username}</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-01-31T09:56:39.707014" elapsed="0.003341"/>
+</kw>
+<return>
+<value>${login_success}</value>
+<status status="PASS" start="2026-01-31T09:56:39.710508" elapsed="0.000120"/>
+</return>
+<msg time="2026-01-31T09:56:39.711007" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:39.467074" elapsed="0.244024"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${login_success}</arg>
+<arg>Logout Safely</arg>
+<arg>${username}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:39.711371" elapsed="0.000622"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-01-31T09:56:39.712351" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-31T09:56:39.714285" elapsed="2.266781"/>
+</kw>
+<arg>${login_success}</arg>
+<arg>Close Browser</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-01-31T09:56:39.712280" elapsed="2.269098"/>
+</kw>
+<arg>${row['username']}</arg>
+<arg>${row['password']}</arg>
+<status status="PASS" start="2026-01-31T09:56:34.109739" elapsed="7.871882"/>
+</kw>
+<var name="${row}">{'username': 'student', 'password': 'wrongpass'}</var>
+<status status="PASS" start="2026-01-31T09:56:34.109446" elapsed="7.872323"/>
+</iter>
+<iter>
+<kw name="Login With Credentials" owner="LoginKeywords">
+<kw name="Open Login Page" owner="LoginKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:41.985289" level="INFO">Opening browser 'chrome' to base url 'https://practicetestautomation.com/practice-test-login/'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-31T09:56:41.984953" elapsed="2.173445"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-31T09:56:44.159058" elapsed="0.072874"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:41.984447" elapsed="2.247785"/>
+</kw>
+<kw name="Enter Credentials" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//input[@id='username']</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-31T09:56:44.233792" elapsed="0.079839"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:44.314806" level="INFO">Typing text 'wronguser' into text field 'xpath=//input[@id='username']'.</msg>
+<arg>xpath=//input[@id='username']</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:44.314082" elapsed="0.335293"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:44.650896" level="INFO">Typing text 'Password123' into text field 'xpath=//input[@id='password']'.</msg>
+<arg>xpath=//input[@id='password']</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:44.649986" elapsed="0.194485"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2026-01-31T09:56:44.232728" elapsed="0.612023"/>
+</kw>
+<kw name="Click Submit Button" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="submit"]</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-31T09:56:44.845814" elapsed="0.042200"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="submit"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-31T09:56:44.888511" elapsed="0.054517"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:44.943967" level="INFO">Clicking element 'xpath=//*[@id="submit"]'.</msg>
+<arg>xpath=//*[@id="submit"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:44.943477" elapsed="0.124932"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-31T09:56:47.070142" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-31T09:56:45.068841" elapsed="2.001534"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:44.845177" elapsed="2.225423"/>
+</kw>
+<kw name="Capture Login Screenshot" owner="LoginKeywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:47.309383" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="wronguser_login.png"&gt;&lt;img src="wronguser_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${username}_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-01-31T09:56:47.071658" elapsed="0.237951"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:47.070984" elapsed="0.238862"/>
+</kw>
+<kw name="Assert Login Title" owner="LoginKeywords">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:47.516517" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-87.png"&gt;&lt;img src="selenium-screenshot-87.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-01-31T09:56:47.516889" level="FAIL">Title should have been 'Logged In Successfully | Practice Test Automation' but was 'Test Login | Practice Test Automation'.</msg>
+<arg>Logged In Successfully | Practice Test Automation</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="FAIL" start="2026-01-31T09:56:47.311696" elapsed="0.207496">Title should have been 'Logged In Successfully | Practice Test Automation' but was 'Test Login | Practice Test Automation'.</status>
+</kw>
+<msg time="2026-01-31T09:56:47.519570" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Title Should Be</arg>
+<arg>Logged In Successfully | Practice Test Automation</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-01-31T09:56:47.310959" elapsed="0.208681"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${login_success}</arg>
+<arg>Log To Console</arg>
+<arg>Login succeeded for user: ${username}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:47.520016" elapsed="0.000767"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-01-31T09:56:47.521350" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Login failed for user: ${username}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-31T09:56:47.524298" elapsed="0.001247"/>
+</kw>
+<arg>${login_success}</arg>
+<arg>Log To Console</arg>
+<arg>Login failed for user: ${username}</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-01-31T09:56:47.521250" elapsed="0.004617"/>
+</kw>
+<return>
+<value>${login_success}</value>
+<status status="PASS" start="2026-01-31T09:56:47.526076" elapsed="0.000153"/>
+</return>
+<msg time="2026-01-31T09:56:47.526731" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:47.310288" elapsed="0.216537"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${login_success}</arg>
+<arg>Logout Safely</arg>
+<arg>${username}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:47.527212" elapsed="0.000970"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-01-31T09:56:47.528653" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-31T09:56:47.530786" elapsed="2.326058"/>
+</kw>
+<arg>${login_success}</arg>
+<arg>Close Browser</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-01-31T09:56:47.528557" elapsed="2.328495"/>
+</kw>
+<arg>${row['username']}</arg>
+<arg>${row['password']}</arg>
+<status status="PASS" start="2026-01-31T09:56:41.982763" elapsed="7.874433"/>
+</kw>
+<var name="${row}">{'username': 'wronguser', 'password': 'Password123'}</var>
+<status status="PASS" start="2026-01-31T09:56:41.982213" elapsed="7.875069"/>
+</iter>
+<iter>
+<kw name="Login With Credentials" owner="LoginKeywords">
+<kw name="Open Login Page" owner="LoginKeywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:49.860129" level="INFO">Opening browser 'chrome' to base url 'https://practicetestautomation.com/practice-test-login/'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-01-31T09:56:49.859774" elapsed="2.193781"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-01-31T09:56:52.054106" elapsed="0.074784"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:49.859321" elapsed="2.269931"/>
+</kw>
+<kw name="Enter Credentials" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//input[@id='username']</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-31T09:56:52.131090" elapsed="0.084243"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:52.216689" level="INFO">Typing text 'wronguser' into text field 'xpath=//input[@id='username']'.</msg>
+<arg>xpath=//input[@id='username']</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:52.215898" elapsed="0.278919"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:52.495932" level="INFO">Typing text 'wrongpass' into text field 'xpath=//input[@id='password']'.</msg>
+<arg>xpath=//input[@id='password']</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:52.495222" elapsed="0.164459"/>
+</kw>
+<arg>${username}</arg>
+<arg>${password}</arg>
+<status status="PASS" start="2026-01-31T09:56:52.129873" elapsed="0.530116"/>
+</kw>
+<kw name="Click Submit Button" owner="LoginKeywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="submit"]</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-01-31T09:56:52.661186" elapsed="0.037895"/>
+</kw>
+<kw name="Wait Until Element Is Enabled" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="submit"]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-01-31T09:56:52.699492" elapsed="0.049445"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:52.749813" level="INFO">Clicking element 'xpath=//*[@id="submit"]'.</msg>
+<arg>xpath=//*[@id="submit"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-01-31T09:56:52.749374" elapsed="0.129509"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-01-31T09:56:54.880467" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-01-31T09:56:52.879299" elapsed="2.001421"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:52.660482" elapsed="2.220473"/>
+</kw>
+<kw name="Capture Login Screenshot" owner="LoginKeywords">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:55.092723" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="wronguser_login.png"&gt;&lt;img src="wronguser_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${username}_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-01-31T09:56:54.882100" elapsed="0.210858"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:54.881369" elapsed="0.211842"/>
+</kw>
+<kw name="Assert Login Title" owner="LoginKeywords">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-01-31T09:56:55.291223" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-88.png"&gt;&lt;img src="selenium-screenshot-88.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-01-31T09:56:55.291536" level="FAIL">Title should have been 'Logged In Successfully | Practice Test Automation' but was 'Test Login | Practice Test Automation'.</msg>
+<arg>Logged In Successfully | Practice Test Automation</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="FAIL" start="2026-01-31T09:56:55.095091" elapsed="0.198171">Title should have been 'Logged In Successfully | Practice Test Automation' but was 'Test Login | Practice Test Automation'.</status>
+</kw>
+<msg time="2026-01-31T09:56:55.293608" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>Title Should Be</arg>
+<arg>Logged In Successfully | Practice Test Automation</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-01-31T09:56:55.094336" elapsed="0.199346"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${login_success}</arg>
+<arg>Log To Console</arg>
+<arg>Login succeeded for user: ${username}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:55.294035" elapsed="0.000704"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-01-31T09:56:55.295066" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Login failed for user: ${username}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-31T09:56:55.297254" elapsed="0.001020"/>
+</kw>
+<arg>${login_success}</arg>
+<arg>Log To Console</arg>
+<arg>Login failed for user: ${username}</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-01-31T09:56:55.294993" elapsed="0.003816"/>
+</kw>
+<return>
+<value>${login_success}</value>
+<status status="PASS" start="2026-01-31T09:56:55.298992" elapsed="0.000116"/>
+</return>
+<msg time="2026-01-31T09:56:55.299494" level="INFO">${login_success} = False</msg>
+<var>${login_success}</var>
+<arg>${username}</arg>
+<status status="PASS" start="2026-01-31T09:56:55.093655" elapsed="0.205905"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${login_success}</arg>
+<arg>Logout Safely</arg>
+<arg>${username}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-31T09:56:55.299882" elapsed="0.000675"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-01-31T09:56:55.300881" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-01-31T09:56:55.302546" elapsed="2.303000"/>
+</kw>
+<arg>${login_success}</arg>
+<arg>Close Browser</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-01-31T09:56:55.300801" elapsed="2.304933"/>
+</kw>
+<arg>${row['username']}</arg>
+<arg>${row['password']}</arg>
+<status status="PASS" start="2026-01-31T09:56:49.857843" elapsed="7.748039"/>
+</kw>
+<var name="${row}">{'username': 'wronguser', 'password': 'wrongpass'}</var>
+<status status="PASS" start="2026-01-31T09:56:49.857541" elapsed="7.748432"/>
+</iter>
+<var>${row}</var>
+<value>@{rows}</value>
+<status status="PASS" start="2026-01-31T09:56:22.881323" elapsed="34.724747"/>
+</for>
+<kw name="Close Workbook" owner="RPA.Excel.Files">
+<msg time="2026-01-31T09:56:57.607193" level="INFO">Closing workbook: &lt;RPA.Excel.Files.XlsxWorkbook object at 0x000002915385B4D0&gt;</msg>
+<doc>Close the active workbook.</doc>
+<status status="PASS" start="2026-01-31T09:56:57.606863" elapsed="0.000450"/>
+</kw>
+<status status="PASS" start="2026-01-31T09:56:22.865611" elapsed="34.742369"/>
+</test>
+<status status="PASS" start="2026-01-31T09:56:21.886976" elapsed="35.723131"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Datadriven" id="s1" pass="1" fail="0" skip="0">Datadriven</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-01-31T09:56:30.108095" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<msg time="2026-01-31T09:56:34.106999" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<msg time="2026-01-31T09:56:39.707105" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<msg time="2026-01-31T09:56:39.712351" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<msg time="2026-01-31T09:56:47.521350" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<msg time="2026-01-31T09:56:47.528653" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<msg time="2026-01-31T09:56:55.295066" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<msg time="2026-01-31T09:56:55.300881" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+</errors>
+</robot>

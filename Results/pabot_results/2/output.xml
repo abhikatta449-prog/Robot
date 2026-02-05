@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:04:16.559215" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Bearertoken1" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\bearertoken1.robot">
+<test id="s1-s1-t1" name="Simple SOAP-Like POST" line="10">
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-02-05T09:04:17.155936" level="INFO">${xml_body} = &lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"&gt;
+&lt;soap:Body&gt;
+&lt;HealthCheck&gt;
+&lt;System&gt;TestSystem&lt;/System&gt;
+&lt;User&gt;RobotFramework&lt;/User&gt;
+&lt;/Health...</msg>
+<var>${xml_body}</var>
+<arg>SEPARATOR=\n</arg>
+<arg>&lt;?xml version="1.0" encoding="UTF-8"?&gt;</arg>
+<arg>&lt;soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"&gt;</arg>
+<arg>&lt;soap:Body&gt;</arg>
+<arg>&lt;HealthCheck&gt;</arg>
+<arg>&lt;System&gt;TestSystem&lt;/System&gt;</arg>
+<arg>&lt;User&gt;RobotFramework&lt;/User&gt;</arg>
+<arg>&lt;/HealthCheck&gt;</arg>
+<arg>&lt;/soap:Body&gt;</arg>
+<arg>&lt;/soap:Envelope&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-02-05T09:04:17.153006" elapsed="0.003083"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-05T09:04:17.158553" level="INFO">&amp;{headers} = { Content-Type=text/xml; charset=utf-8 | SOAPAction=HealthCheck }</msg>
+<var>&amp;{headers}</var>
+<arg>Content-Type=text/xml; charset=utf-8</arg>
+<arg>SOAPAction=HealthCheck</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-05T09:04:17.156855" elapsed="0.001820"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:04:17.160093" level="INFO">Creating Session using : alias=soap_session, url=https://httpbin.org, headers={'Content-Type': 'text/xml; charset=utf-8', 'SOAPAction': 'HealthCheck'},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>soap_session</arg>
+<arg>${BASE_URL}</arg>
+<arg>headers=${headers}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-05T09:04:17.159069" elapsed="0.001586"/>
+</kw>
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:04:18.851758" level="INFO">POST Request : url=https://httpbin.org/post 
+ path_url=/post 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'text/xml; charset=utf-8', 'SOAPAction': 'HealthCheck', 'Content-Length': '236'} 
+ body=&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"&gt;
+&lt;soap:Body&gt;
+&lt;HealthCheck&gt;
+&lt;System&gt;TestSystem&lt;/System&gt;
+&lt;User&gt;RobotFramework&lt;/User&gt;
+&lt;/HealthCheck&gt;
+&lt;/soap:Body&gt;
+&lt;/soap:Envelope&gt; 
+ </msg>
+<msg time="2026-02-05T09:04:18.852048" level="INFO">POST Response : url=https://httpbin.org/post 
+ status=200, reason=OK 
+ headers={'Date': 'Thu, 05 Feb 2026 14:04:18 GMT', 'Content-Type': 'application/json', 'Content-Length': '734', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'} 
+ body={
+  "args": {}, 
+  "data": "&lt;?xml version=\"1.0\" encoding=\"UTF-8\"?&gt;\n&lt;soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"&gt;\n&lt;soap:Body&gt;\n&lt;HealthCheck&gt;\n&lt;System&gt;TestSystem&lt;/System&gt;\n&lt;User&gt;RobotFramework&lt;/User&gt;\n&lt;/HealthCheck&gt;\n&lt;/soap:Body&gt;\n&lt;/soap:Envelope&gt;", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate", 
+    "Content-Length": "236", 
+    "Content-Type": "text/xml; charset=utf-8", 
+    "Host": "httpbin.org", 
+    "Soapaction": "HealthCheck", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-6984a360-4bac5ded41f0705d4ba93daa"
+  }, 
+  "json": null, 
+  "origin": "142.198.225.84", 
+  "url": "https://httpbin.org/post"
+}
+ 
+ </msg>
+<msg time="2026-02-05T09:04:18.852286" level="INFO">C:\Users\Abhilsh\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'httpbin.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(</msg>
+<msg time="2026-02-05T09:04:18.852860" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>soap_session</arg>
+<arg>${POST_PATH}</arg>
+<arg>data=${xml_body}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-05T09:04:17.161013" elapsed="1.691934"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-05T09:04:18.855007" level="INFO">Status code: 200</msg>
+<arg>Status code: ${response.status_code}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-05T09:04:18.853305" elapsed="0.001826"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-05T09:04:18.856965" level="INFO">Response body: {
+  "args": {}, 
+  "data": "&lt;?xml version=\"1.0\" encoding=\"UTF-8\"?&gt;\n&lt;soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\"&gt;\n&lt;soap:Body&gt;\n&lt;HealthCheck&gt;\n&lt;System&gt;TestSystem&lt;/System&gt;\n&lt;User&gt;RobotFramework&lt;/User&gt;\n&lt;/HealthCheck&gt;\n&lt;/soap:Body&gt;\n&lt;/soap:Envelope&gt;", 
+  "files": {}, 
+  "form": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate", 
+    "Content-Length": "236", 
+    "Content-Type": "text/xml; charset=utf-8", 
+    "Host": "httpbin.org", 
+    "Soapaction": "HealthCheck", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-6984a360-4bac5ded41f0705d4ba93daa"
+  }, 
+  "json": null, 
+  "origin": "142.198.225.84", 
+  "url": "https://httpbin.org/post"
+}
+</msg>
+<arg>Response body: ${response.content}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-05T09:04:18.855463" elapsed="0.001658"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-05T09:04:18.858738" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-02-05T09:04:18.857387" elapsed="0.001524"/>
+</kw>
+<kw name="Handl">
+<msg time="2026-02-05T09:04:18.860691" level="FAIL">No keyword with name 'Handl' found. Did you mean:
+    RequestsLibrary.HEAD</msg>
+<status status="FAIL" start="2026-02-05T09:04:18.860175" elapsed="0.000821">No keyword with name 'Handl' found. Did you mean:
+    RequestsLibrary.HEAD</status>
+</kw>
+<status status="FAIL" start="2026-02-05T09:04:17.150838" elapsed="1.710760">No keyword with name 'Handl' found. Did you mean:
+    RequestsLibrary.HEAD</status>
+</test>
+<status status="FAIL" start="2026-02-05T09:04:16.667878" elapsed="2.196952"/>
+</suite>
+<status status="FAIL" start="2026-02-05T09:04:16.612979" elapsed="2.253333"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="0" fail="1" skip="0">Suites</stat>
+<stat name="Bearertoken1" id="s1-s1" pass="0" fail="1" skip="0">Suites.Bearertoken1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:04:14.274417" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Bearertoken" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\Bearertoken.robot">
+<test id="s1-s1-t1" name="Bearer Token Authentication Demo" line="9">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-05T09:04:14.940414" level="INFO">&amp;{headers} = { Authorization=Bearer my-demo-token-123 }</msg>
+<var>&amp;{headers}</var>
+<arg>Authorization=Bearer ${TOKEN}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-05T09:04:14.938089" elapsed="0.002432"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:04:14.942305" level="INFO">Creating Session using : alias=api, url=https://httpbin.org, headers={'Authorization': 'Bearer my-demo-token-123'},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<arg>headers=${headers}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-05T09:04:14.940879" elapsed="0.001834"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:04:15.356944" level="INFO">GET Request : url=https://httpbin.org/bearer 
+ path_url=/bearer 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Bearer my-demo-token-123'} 
+ body=None 
+ </msg>
+<msg time="2026-02-05T09:04:15.357200" level="INFO">GET Response : url=https://httpbin.org/bearer 
+ status=200, reason=OK 
+ headers={'Date': 'Thu, 05 Feb 2026 14:04:14 GMT', 'Content-Type': 'application/json', 'Content-Length': '61', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'} 
+ body={
+  "authenticated": true, 
+  "token": "my-demo-token-123"
+}
+ 
+ </msg>
+<msg time="2026-02-05T09:04:15.357337" level="INFO">C:\Users\Abhilsh\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'httpbin.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(</msg>
+<msg time="2026-02-05T09:04:15.357866" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<var>${resp}</var>
+<arg>api</arg>
+<arg>/bearer</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-05T09:04:14.942999" elapsed="0.414935"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-05T09:04:15.359851" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${resp.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-02-05T09:04:15.358245" elapsed="0.001752"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${resp.json()}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:15.360257" elapsed="0.001489"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${resp.json()}[authenticated]</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" start="2026-02-05T09:04:15.361989" elapsed="0.001320"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${resp.json()}[token]</arg>
+<arg>${TOKEN}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-05T09:04:15.363567" elapsed="0.001341"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:04:14.935730" elapsed="0.429442"/>
+</test>
+<status status="PASS" start="2026-02-05T09:04:14.380025" elapsed="0.987791"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:04:14.327706" elapsed="1.041763"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Bearertoken" id="s1-s1" pass="1" fail="0" skip="0">Suites.Bearertoken</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

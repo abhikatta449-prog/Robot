@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:05:56.308293" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Newlogin" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\newlogin.robot">
+<test id="s1-s1-t1" name="Login With CSV Data" line="11">
+<kw name="Read Csv File" owner="CsvLibrary">
+<msg time="2026-02-05T09:05:56.907446" level="FAIL">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/data1.csv'</msg>
+<var>${rows}</var>
+<arg>${CSV_FILE}</arg>
+<doc>Reads a CSV file and stores rows in memory</doc>
+<status status="FAIL" start="2026-02-05T09:05:56.906231" elapsed="0.002966">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/data1.csv'</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Total rows read: ${rows}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:56.909792" elapsed="0.000280"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Get Value" owner="CsvLibrary">
+<var>${username}</var>
+<arg>${i}</arg>
+<arg>username</arg>
+<doc>Returns a single cell value from the CSV</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:56.911118" elapsed="0.000184"/>
+</kw>
+<kw name="Get Value" owner="CsvLibrary">
+<var>${password}</var>
+<arg>${i}</arg>
+<arg>password</arg>
+<doc>Returns a single cell value from the CSV</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:56.911546" elapsed="0.000173"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:56.911974" elapsed="0.000189"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>xpath://input[@id='Email']</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:56.912444" elapsed="0.000180"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>xpath://input[@id='Password']</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:56.912828" elapsed="0.000158"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>xpath://button[normalize-space()='Log in']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:56.913199" elapsed="0.000151"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:56.913532" elapsed="0.000141"/>
+</kw>
+<var name="${i}"/>
+<status status="NOT RUN" start="2026-02-05T09:05:56.910729" elapsed="0.003028"/>
+</iter>
+<var>${i}</var>
+<value>${rows}</value>
+<status status="NOT RUN" start="2026-02-05T09:05:56.910264" elapsed="0.003618"/>
+</for>
+<status status="FAIL" start="2026-02-05T09:05:56.903724" elapsed="0.010536">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/data1.csv'</status>
+</test>
+<status status="FAIL" start="2026-02-05T09:05:56.412984" elapsed="0.502515"/>
+</suite>
+<status status="FAIL" start="2026-02-05T09:05:56.351767" elapsed="0.564682"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="0" fail="1" skip="0">Suites</stat>
+<stat name="Newlogin" id="s1-s1" pass="0" fail="1" skip="0">Suites.Newlogin</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

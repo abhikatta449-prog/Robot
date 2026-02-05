@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:05:00.750892" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Gtest" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\gtest.robot">
+<test id="s1-s1-t1" name="Open Google" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:01.305338" level="INFO">Opening browser 'firefox' to base url 'https://www.google.com/'.</msg>
+<arg>https://www.google.com/</arg>
+<arg>firefox</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-05T09:05:01.304003" elapsed="12.118475"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-05T09:05:13.423264" elapsed="0.372649"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:13.797894" level="INFO">Typing text 'bobby' into text field 'name = q'.</msg>
+<arg>name = q</arg>
+<arg>bobby</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:05:13.796514" elapsed="0.296493"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:14.096456" level="INFO">Sending key(s) ('ENTER',) to name = q element.</msg>
+<msg time="2026-02-05T09:05:14.655293" level="INFO">Pressing special key ENTER to element.</msg>
+<msg time="2026-02-05T09:05:15.554835" level="INFO">Releasing special key ENTER.</msg>
+<arg>name = q</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-02-05T09:05:14.094416" elapsed="2.495641"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-05T09:05:26.594971" level="INFO">Slept 10 seconds.</msg>
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-05T09:05:16.590544" elapsed="10.004788"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-05T09:05:26.595845" elapsed="12.757523"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:05:01.301132" elapsed="38.052872"/>
+</test>
+<status status="PASS" start="2026-02-05T09:05:00.856516" elapsed="38.499461"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:05:00.806442" elapsed="38.557533"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Gtest" id="s1-s1" pass="1" fail="0" skip="0">Suites.Gtest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

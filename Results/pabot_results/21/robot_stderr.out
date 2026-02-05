@@ -1,0 +1,5 @@
+[ ERROR ] [ DataDriver ] Error in robot file:
+  File "C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\Tdd.robot", line 0
+[ ERROR ] In source file:
+  File "C:/Users/Abhilsh/Downloads/login_data.xlsx", line 0
+[ ERROR ] Calling method '_start_suite' of listener 'DataDriver' failed: ValueError: Unassigned requiered argument detected: ${username}.

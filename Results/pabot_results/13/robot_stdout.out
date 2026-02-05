@@ -1,0 +1,36 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.Jsontest                                                               
+==============================================================================
+Read JSON File                                                          
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\jsontest.robot:5
+    T:  Read JSON File    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\jsontest.robot:6
+      Get Value From Json File    ../testdata/user.json    name
+______________________________________________________________________________
+| FAIL |
+FileNotFoundError: [Errno 2] No such file or directory: '../testdata/user.json'
+------------------------------------------------------------------------------
+Read Nested JSON From File                                              
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\jsontest.robot:9
+    T:  Read Nested JSON From File    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\jsontest.robot:10
+      Get Nested Value From Json File    ../testdata/user.json
+______________________________________________________________________________
+| FAIL |
+FileNotFoundError: [Errno 2] No such file or directory: '../testdata/user.json'
+------------------------------------------------------------------------------
+Suites.Jsontest                                                       | FAIL |
+2 tests, 0 passed, 2 failed
+==============================================================================
+Suites                                                                | FAIL |
+2 tests, 0 passed, 2 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\13\output.xml

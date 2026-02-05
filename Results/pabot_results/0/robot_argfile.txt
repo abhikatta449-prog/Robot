@@ -1,0 +1,38 @@
+--name Suites
+--suite Suites.Badicauth
+--variable CALLER_ID:a89fb38af86a474c92af8d91e9ff54a0
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:0
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:2
+--variable PABOTQUEUEINDEX:0
+--variable PABOTLASTLEVEL:Suites.Badicauth
+--outputdir Results\pabot_results\0
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--consolecolors off
+--consolemarkers off
+tests\Bearertoken.robot
+tests\DDttest.robot
+tests\Datetest.robot
+tests\GetAlllinks.robot
+tests\Handlealert.robot
+tests\Handlemultiplewindow.robot
+tests\LoginTest.robot
+tests\Tdd.robot
+tests\badicauth.robot
+tests\bearertoken1.robot
+tests\database.robot
+tests\datadriven.robot
+tests\demo.robot
+tests\exceltest.robot
+tests\gtest.robot
+tests\jsontest.robot
+tests\multiplewindows.robot
+tests\newlogin.robot
+tests\oath2.robot
+tests\oauth1.robot
+tests\request.robot
+tests\scrolltowindow.robot

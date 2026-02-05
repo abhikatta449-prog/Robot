@@ -1,0 +1,1169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:04:43.041008" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="GetAlllinks" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\GetAlllinks.robot">
+<test id="s1-s1-t1" name="GetAlllinksTest" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:43.420016" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-05T09:04:43.419094" elapsed="3.615703"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.035814" elapsed="0.086338"/>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.171846" level="INFO">@{links} = [ &lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.8")&gt; | &lt;selenium.webdri...</msg>
+<var>@{links}</var>
+<arg>xpath=//a</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.122897" elapsed="0.049791"/>
+</kw>
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2026-02-05T09:04:47.176852" level="INFO">Length is 46.</msg>
+<msg time="2026-02-05T09:04:47.177349" level="INFO">${count} = 46</msg>
+<var>${count}</var>
+<arg>${links}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.173832" elapsed="0.003658"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Total links found: ${count}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.178148" elapsed="0.002023"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.221090" level="INFO">${text} = </msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.182552" elapsed="0.038707"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.270005" level="INFO">${href} = https://github.com/tourdedave/the-internet</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.221883" elapsed="0.048322"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.270775" elapsed="0.002035"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.8")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.181770" elapsed="0.091330"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.463203" level="INFO">${text} = A/B Testing</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.279563" elapsed="0.183784"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.483060" level="INFO">${href} = https://the-internet.herokuapp.com/abtest</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.463849" elapsed="0.019355"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.483659" elapsed="0.003198"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.9")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.273661" elapsed="0.213414"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.533149" level="INFO">${text} = Add/Remove Elements</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.488925" elapsed="0.044381"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.562672" level="INFO">${href} = https://the-internet.herokuapp.com/add_remove_elements/</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.533872" elapsed="0.028944"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.563274" elapsed="0.001430"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.10")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.488298" elapsed="0.076624"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.595582" level="INFO">${text} = Basic Auth</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.565882" elapsed="0.029838"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.627387" level="INFO">${href} = https://the-internet.herokuapp.com/basic_auth</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.596150" elapsed="0.031370"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.628012" elapsed="0.001257"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.11")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.565335" elapsed="0.064164"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.657742" level="INFO">${text} = Broken Images</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.630389" elapsed="0.027484"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.692035" level="INFO">${href} = https://the-internet.herokuapp.com/broken_images</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.658308" elapsed="0.033867"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.692598" elapsed="0.001276"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.12")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.629892" elapsed="0.064187"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.739816" level="INFO">${text} = Challenging DOM</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.695422" elapsed="0.044553"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.776729" level="INFO">${href} = https://the-internet.herokuapp.com/challenging_dom</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.740450" elapsed="0.036412"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.777294" elapsed="0.001290"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.13")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.694896" elapsed="0.083857"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.838052" level="INFO">${text} = Checkboxes</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.779600" elapsed="0.058589"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.868576" level="INFO">${href} = https://the-internet.herokuapp.com/checkboxes</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.838701" elapsed="0.030014"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.869132" elapsed="0.001443"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.14")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.779120" elapsed="0.091652"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.888984" level="INFO">${text} = Context Menu</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.871737" elapsed="0.017364"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.903116" level="INFO">${href} = https://the-internet.herokuapp.com/context_menu</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.889579" elapsed="0.013627"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.903500" elapsed="0.001792"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.15")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.871164" elapsed="0.034316"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:47.937849" level="INFO">${text} = Digest Authentication</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.906409" elapsed="0.031587"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.035300" level="INFO">${href} = https://the-internet.herokuapp.com/digest_auth</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:47.938744" elapsed="0.096704"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.035898" elapsed="0.001244"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.16")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:47.905873" elapsed="0.131451"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.057362" level="INFO">${text} = Disappearing Elements</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.038232" elapsed="0.019412"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.105773" level="INFO">${href} = https://the-internet.herokuapp.com/disappearing_elements</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.058197" elapsed="0.047717"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.106340" elapsed="0.001375"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.17")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.037695" elapsed="0.070231"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.139493" level="INFO">${text} = Drag and Drop</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.110449" elapsed="0.029163"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.219873" level="INFO">${href} = https://the-internet.herokuapp.com/drag_and_drop</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.140024" elapsed="0.079968"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.221039" elapsed="0.001190"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.18")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.109866" elapsed="0.112510"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.241786" level="INFO">${text} = Dropdown</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.223202" elapsed="0.019410"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.274891" level="INFO">${href} = https://the-internet.herokuapp.com/dropdown</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.243103" elapsed="0.031931"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.275820" elapsed="0.001317"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.19")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.222661" elapsed="0.054682"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.296847" level="INFO">${text} = Dynamic Content</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.278324" elapsed="0.018667"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.318699" level="INFO">${href} = https://the-internet.herokuapp.com/dynamic_content</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.297747" elapsed="0.021101"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.319483" elapsed="0.001658"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.20")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.277809" elapsed="0.043569"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.341036" level="INFO">${text} = Dynamic Controls</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.322507" elapsed="0.018666"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.362503" level="INFO">${href} = https://the-internet.herokuapp.com/dynamic_controls</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.341622" elapsed="0.020982"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.362921" elapsed="0.001488"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.21")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.321865" elapsed="0.042780"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.385345" level="INFO">${text} = Dynamic Loading</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.365812" elapsed="0.019678"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.405678" level="INFO">${href} = https://the-internet.herokuapp.com/dynamic_loading</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.385937" elapsed="0.019843"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.406107" elapsed="0.001053"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.22")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.365108" elapsed="0.042204"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.451323" level="INFO">${text} = Entry Ad</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.407997" elapsed="0.043471"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.523419" level="INFO">${href} = https://the-internet.herokuapp.com/entry_ad</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.451926" elapsed="0.071613"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.523936" elapsed="0.001202"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.23")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.407597" elapsed="0.117694"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.592985" level="INFO">${text} = Exit Intent</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.526066" elapsed="0.067057"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.623738" level="INFO">${href} = https://the-internet.herokuapp.com/exit_intent</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.593562" elapsed="0.030276"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.624160" elapsed="0.001036"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.24")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.525633" elapsed="0.099707"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.672621" level="INFO">${text} = File Download</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.625999" elapsed="0.046772"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.725308" level="INFO">${href} = https://the-internet.herokuapp.com/download</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.673206" elapsed="0.052250"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.725963" elapsed="0.002175"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.25")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.625611" elapsed="0.102769"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.777044" level="INFO">${text} = File Upload</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.731917" elapsed="0.045252"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.842675" level="INFO">${href} = https://the-internet.herokuapp.com/upload</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.777577" elapsed="0.065201"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.843499" elapsed="0.001242"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.26")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.729112" elapsed="0.115779"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.877467" level="INFO">${text} = Floating Menu</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.845932" elapsed="0.031699"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:48.923444" level="INFO">${href} = https://the-internet.herokuapp.com/floating_menu</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.878076" elapsed="0.045492"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.923971" elapsed="0.013064"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.27")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.845300" elapsed="0.091932"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.180641" level="INFO">${text} = Forgot Password</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:48.950116" elapsed="0.230665"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.210986" level="INFO">${href} = https://the-internet.herokuapp.com/forgot_password</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.181248" elapsed="0.029882"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.211608" elapsed="0.001479"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.28")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:48.937597" elapsed="0.275698"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.253329" level="INFO">${text} = Form Authentication</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.214593" elapsed="0.038887"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.283167" level="INFO">${href} = https://the-internet.herokuapp.com/login</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.253965" elapsed="0.029350"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.283786" elapsed="0.001531"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.29")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.213729" elapsed="0.071810"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.352789" level="INFO">${text} = Frames</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.286567" elapsed="0.066395"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.469517" level="INFO">${href} = https://the-internet.herokuapp.com/frames</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.353646" elapsed="0.116016"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.470130" elapsed="0.001460"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.30")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.285995" elapsed="0.185838"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.502619" level="INFO">${text} = Geolocation</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.473820" elapsed="0.028951"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.545838" level="INFO">${href} = https://the-internet.herokuapp.com/geolocation</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.503261" elapsed="0.042842"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.547031" elapsed="0.002239"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.31")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.472267" elapsed="0.077248"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.604741" level="INFO">${text} = Horizontal Slider</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.550613" elapsed="0.054275"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.661450" level="INFO">${href} = https://the-internet.herokuapp.com/horizontal_slider</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.605433" elapsed="0.056162"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.662365" elapsed="0.001589"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.32")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.549965" elapsed="0.114231"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.686487" level="INFO">${text} = Hovers</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.665265" elapsed="0.021387"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.711142" level="INFO">${href} = https://the-internet.herokuapp.com/hovers</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.687148" elapsed="0.024157"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.711805" elapsed="0.001505"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.33")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.664635" elapsed="0.048891"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.735799" level="INFO">${text} = Infinite Scroll</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.714643" elapsed="0.021302"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.759963" level="INFO">${href} = https://the-internet.herokuapp.com/infinite_scroll</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.736424" elapsed="0.023694"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.760618" elapsed="0.001845"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.34")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.713966" elapsed="0.048801"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.791223" level="INFO">${text} = Inputs</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.764774" elapsed="0.026627"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.823941" level="INFO">${href} = https://the-internet.herokuapp.com/inputs</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.792183" elapsed="0.031961"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.824885" elapsed="0.002534"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.35")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.763700" elapsed="0.064557"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.867275" level="INFO">${text} = JQuery UI Menus</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.830104" elapsed="0.037370"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.907755" level="INFO">${href} = https://the-internet.herokuapp.com/jqueryui/menu</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.868205" elapsed="0.039759"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.908723" elapsed="0.002316"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.36")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.829118" elapsed="0.082290"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.948658" level="INFO">${text} = JavaScript Alerts</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.913278" elapsed="0.035643"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:49.981837" level="INFO">${href} = https://the-internet.herokuapp.com/javascript_alerts</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.949605" elapsed="0.032540"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.982926" elapsed="0.002366"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.37")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.912085" elapsed="0.073576"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.024973" level="INFO">${text} = JavaScript onload event error</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:49.987433" elapsed="0.037864"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.061595" level="INFO">${href} = https://the-internet.herokuapp.com/javascript_error</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.026064" elapsed="0.035757"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.062508" elapsed="0.002368"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.38")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:49.986417" elapsed="0.079017"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.107476" level="INFO">${text} = Key Presses</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.067723" elapsed="0.039986"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.147186" level="INFO">${href} = https://the-internet.herokuapp.com/key_presses</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.108592" elapsed="0.038809"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.148129" elapsed="0.002109"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.39")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.066612" elapsed="0.083889"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.182419" level="INFO">${text} = Large &amp; Deep DOM</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.151914" elapsed="0.030704"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.225995" level="INFO">${href} = https://the-internet.herokuapp.com/large</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.183273" elapsed="0.042917"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.227017" elapsed="0.002405"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.40")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.151035" elapsed="0.078721"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.295589" level="INFO">${text} = Multiple Windows</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.232057" elapsed="0.063662"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.334634" level="INFO">${href} = https://the-internet.herokuapp.com/windows</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.296186" elapsed="0.038655"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.335464" elapsed="0.002102"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.41")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.230741" elapsed="0.107147"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.370672" level="INFO">${text} = Nested Frames</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.339464" elapsed="0.031387"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.418879" level="INFO">${href} = https://the-internet.herokuapp.com/nested_frames</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.371472" elapsed="0.047612"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.419772" elapsed="0.002178"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.42")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.338546" elapsed="0.083630"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.468301" level="INFO">${text} = Notification Messages</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.423250" elapsed="0.045309"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.508850" level="INFO">${href} = https://the-internet.herokuapp.com/notification_message</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.469414" elapsed="0.040006"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.511172" elapsed="0.003402"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.43")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.422642" elapsed="0.092317"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.555340" level="INFO">${text} = Redirect Link</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.516991" elapsed="0.038649"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.592956" level="INFO">${href} = https://the-internet.herokuapp.com/redirector</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.556222" elapsed="0.037060"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.594203" elapsed="0.003853"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.44")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.515647" elapsed="0.082878"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.625657" level="INFO">${text} = Secure File Download</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.599854" elapsed="0.025967"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.661466" level="INFO">${href} = https://the-internet.herokuapp.com/download_secure</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.626639" elapsed="0.035001"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.662506" elapsed="0.001870"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.45")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.599066" elapsed="0.065592"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.691590" level="INFO">${text} = Shadow DOM</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.666082" elapsed="0.025637"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.751418" level="INFO">${href} = https://the-internet.herokuapp.com/shadowdom</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.692145" elapsed="0.059425"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.752102" elapsed="0.001627"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.46")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.665250" elapsed="0.088698"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.833192" level="INFO">${text} = Shifting Content</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.755011" elapsed="0.078365"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.890029" level="INFO">${href} = https://the-internet.herokuapp.com/shifting_content</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.833940" elapsed="0.056315"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.890824" elapsed="0.001604"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.47")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.754390" elapsed="0.138234"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.933605" level="INFO">${text} = Slow Resources</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.893651" elapsed="0.040097"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.959117" level="INFO">${href} = https://the-internet.herokuapp.com/slow</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.934259" elapsed="0.024981"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.959707" elapsed="0.001522"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.48")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.893032" elapsed="0.068406"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:50.984915" level="INFO">${text} = Sortable Data Tables</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.962462" elapsed="0.022583"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.011276" level="INFO">${href} = https://the-internet.herokuapp.com/tables</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:50.985484" elapsed="0.026067"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.012106" elapsed="0.002152"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.49")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:50.961860" elapsed="0.052684"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.043379" level="INFO">${text} = Status Codes</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.015838" elapsed="0.027695"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.066237" level="INFO">${href} = https://the-internet.herokuapp.com/status_codes</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.044031" elapsed="0.022342"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.066870" elapsed="0.001426"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.50")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:51.015232" elapsed="0.053246"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.103643" level="INFO">${text} = Typos</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.069420" elapsed="0.034342"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.135978" level="INFO">${href} = https://the-internet.herokuapp.com/typos</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.104175" elapsed="0.031919"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.136549" elapsed="0.002893"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.51")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:51.068894" elapsed="0.070987"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.168584" level="INFO">${text} = WYSIWYG Editor</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.141062" elapsed="0.027641"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.198139" level="INFO">${href} = https://the-internet.herokuapp.com/tinymce</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.169103" elapsed="0.029164"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.198723" elapsed="0.001705"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.52")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:51.140467" elapsed="0.060179"/>
+</iter>
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.236035" level="INFO">${text} = Elemental Selenium</msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.201801" elapsed="0.034355"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:51.266680" level="INFO">${href} = http://elementalselenium.com/</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.236563" elapsed="0.030260"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text} | URL: ${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.267261" elapsed="0.001871"/>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="cbc5dc2d0010a24763d3c5aa61c62f8e", element="f.5348D8E3F559F31E061C875B2C6184DF.d.5A6FBEA11A0AB4B6D8B0CBB6DF25525A.e.53")&gt;</var>
+<status status="PASS" start="2026-02-05T09:04:51.201117" elapsed="0.068229"/>
+</iter>
+<var>${link}</var>
+<value>@{links}</value>
+<status status="PASS" start="2026-02-05T09:04:47.180557" elapsed="4.090602"/>
+</for>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-05T09:04:51.272234" elapsed="2.744623"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:04:43.417256" elapsed="10.600267"/>
+</test>
+<status status="PASS" start="2026-02-05T09:04:43.121259" elapsed="10.897606"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:04:43.079584" elapsed="10.940756"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="GetAlllinks" id="s1-s1" pass="1" fail="0" skip="0">Suites.GetAlllinks</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

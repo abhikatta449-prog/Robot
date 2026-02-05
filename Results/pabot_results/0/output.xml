@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:04:14.278063" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Badicauth" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\badicauth.robot">
+<test id="s1-s1-t1" name="Basic Auth with create list and manual header" line="8">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-02-05T09:04:14.933822" level="INFO">${auth} = ['user', 'passwd']</msg>
+<var>${auth}</var>
+<arg>user</arg>
+<arg>passwd</arg>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2026-02-05T09:04:14.932789" elapsed="0.001123"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-05T09:04:14.936335" level="INFO">${token} = dXNlcjpwYXNzd2Q=</msg>
+<var>${token}</var>
+<arg>__import__('base64').b64encode(":".join(${auth}).encode()).decode()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-05T09:04:14.934306" elapsed="0.002114"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-05T09:04:14.938165" level="INFO">&amp;{headers} = { Authorization=Basic dXNlcjpwYXNzd2Q= }</msg>
+<var>&amp;{headers}</var>
+<arg>Authorization=Basic ${token}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-05T09:04:14.936779" elapsed="0.001462"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:04:14.939226" level="INFO">Creating Session using : alias=mysession, url=https://httpbin.org, headers={'Authorization': 'Basic dXNlcjpwYXNzd2Q='},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>mysession</arg>
+<arg>${BASE_URL}</arg>
+<arg>headers=${headers}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-05T09:04:14.938548" elapsed="0.001102"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:04:16.496205" level="INFO">GET Request : url=https://httpbin.org/basic-auth/user/passwd 
+ path_url=/basic-auth/user/passwd 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Basic dXNlcjpwYXNzd2Q='} 
+ body=None 
+ </msg>
+<msg time="2026-02-05T09:04:16.496582" level="INFO">GET Response : url=https://httpbin.org/basic-auth/user/passwd 
+ status=200, reason=OK 
+ headers={'Date': 'Thu, 05 Feb 2026 14:04:15 GMT', 'Content-Type': 'application/json', 'Content-Length': '47', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'} 
+ body={
+  "authenticated": true, 
+  "user": "user"
+}
+ 
+ </msg>
+<msg time="2026-02-05T09:04:16.496803" level="INFO">C:\Users\Abhilsh\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'httpbin.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(</msg>
+<msg time="2026-02-05T09:04:16.497426" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>mysession</arg>
+<arg>/basic-auth/user/passwd</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-05T09:04:14.940042" elapsed="1.557506"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-05T09:04:16.500179" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-02-05T09:04:16.498094" elapsed="0.002315"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-05T09:04:16.502622" level="INFO">{
+  "authenticated": true, 
+  "user": "user"
+}
+</msg>
+<arg>${response.content}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-05T09:04:16.500772" elapsed="0.002022"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:04:14.931291" elapsed="1.571882"/>
+</test>
+<status status="PASS" start="2026-02-05T09:04:14.383222" elapsed="2.121006"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:04:14.327484" elapsed="2.178740"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Badicauth" id="s1-s1" pass="1" fail="0" skip="0">Suites.Badicauth</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

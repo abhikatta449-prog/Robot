@@ -1,0 +1,25 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.Bearertoken1                                                           
+==============================================================================
+Simple SOAP-Like POST                                                   
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\bearertoken1.robot:10
+    T:  Simple SOAP-Like POST    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\bearertoken1.robot:40
+      Handl    
+______________________________________________________________________________
+| FAIL |
+No keyword with name 'Handl' found. Did you mean:
+    RequestsLibrary.HEAD
+------------------------------------------------------------------------------
+Suites.Bearertoken1                                                   | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Suites                                                                | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\2\output.xml

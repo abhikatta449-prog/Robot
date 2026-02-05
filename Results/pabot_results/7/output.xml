@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:04:32.068600" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Demo" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\demo.robot">
+<test id="s1-s1-t1" name="SampleTest" line="12">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:32.573111" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com/login'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-05T09:04:32.572138" elapsed="3.092385"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:35.667495" level="INFO">Clicking link 'xpath://a[normalize-space()='Basic Auth']'.</msg>
+<msg time="2026-02-05T09:04:35.955955" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-02-05T09:04:35.956501" level="FAIL">Link with locator 'xpath://a[normalize-space()='Basic Auth']' not found.</msg>
+<arg>xpath://a[normalize-space()='Basic Auth']</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="FAIL" start="2026-02-05T09:04:35.665542" elapsed="0.299183">Link with locator 'xpath://a[normalize-space()='Basic Auth']' not found.</status>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:35.965298" elapsed="0.000288"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>10</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:35.965843" elapsed="0.000197"/>
+</kw>
+<status status="FAIL" start="2026-02-05T09:04:32.570082" elapsed="3.396332">Link with locator 'xpath://a[normalize-space()='Basic Auth']' not found.</status>
+</test>
+<status status="FAIL" start="2026-02-05T09:04:32.188219" elapsed="3.779983"/>
+</suite>
+<status status="FAIL" start="2026-02-05T09:04:32.115292" elapsed="3.853894"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="0" fail="1" skip="0">Suites</stat>
+<stat name="Demo" id="s1-s1" pass="0" fail="1" skip="0">Suites.Demo</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

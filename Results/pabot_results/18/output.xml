@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:06:00.567075" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Oauth1" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\oauth1.robot">
+<test id="s1-s1-t1" name="OAuth 1.0 Demo" line="10">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-05T09:06:01.219190" level="INFO">&amp;{headers} = { Authorization=OAuth oauth_consumer_key="demo", oauth_token="demo", oauth_signature="abc123", oauth_version="1.0" }</msg>
+<var>&amp;{headers}</var>
+<arg>Authorization=${OAUTH_HEADER}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-05T09:06:01.217474" elapsed="0.001816"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:06:01.220389" level="INFO">Creating Session using : alias=api, url=https://httpbin.org, headers={'Authorization': 'OAuth oauth_consumer_key="demo", oauth_token="demo", oauth_signature="abc123", oauth_version="1.0"'},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>api</arg>
+<arg>${BASE_URL}</arg>
+<arg>headers=${headers}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-05T09:06:01.219663" elapsed="0.001123"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:06:01.592481" level="INFO">GET Request : url=https://httpbin.org/get 
+ path_url=/get 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'OAuth oauth_consumer_key="demo", oauth_token="demo", oauth_signature="abc123", oauth_version="1.0"'} 
+ body=None 
+ </msg>
+<msg time="2026-02-05T09:06:01.592880" level="INFO">GET Response : url=https://httpbin.org/get 
+ status=200, reason=OK 
+ headers={'Date': 'Thu, 05 Feb 2026 14:06:00 GMT', 'Content-Type': 'application/json', 'Content-Length': '440', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'} 
+ body={
+  "args": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Accept-Encoding": "gzip, deflate", 
+    "Authorization": "OAuth oauth_consumer_key=\"demo\", oauth_token=\"demo\", oauth_signature=\"abc123\", oauth_version=\"1.0\"", 
+    "Host": "httpbin.org", 
+    "User-Agent": "python-requests/2.32.5", 
+    "X-Amzn-Trace-Id": "Root=1-6984a3c8-4c37ae8967a842380802a97b"
+  }, 
+  "origin": "142.198.225.84", 
+  "url": "https://httpbin.org/get"
+}
+ 
+ </msg>
+<msg time="2026-02-05T09:06:01.593103" level="INFO">C:\Users\Abhilsh\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'httpbin.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(</msg>
+<msg time="2026-02-05T09:06:01.593795" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<var>${resp}</var>
+<arg>api</arg>
+<arg>/get</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-05T09:06:01.221046" elapsed="0.372865"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-05T09:06:01.596917" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${resp.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-02-05T09:06:01.594351" elapsed="0.002800"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-05T09:06:01.599782" level="INFO">{'args': {}, 'headers': {'Accept': '*/*', 'Accept-Encoding': 'gzip, deflate', 'Authorization': 'OAuth oauth_consumer_key="demo", oauth_token="demo", oauth_signature="abc123", oauth_version="1.0"', 'Host': 'httpbin.org', 'User-Agent': 'python-requests/2.32.5', 'X-Amzn-Trace-Id': 'Root=1-6984a3c8-4c37ae8967a842380802a97b'}, 'origin': '142.198.225.84', 'url': 'https://httpbin.org/get'}</msg>
+<arg>${resp.json()}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-05T09:06:01.597576" elapsed="0.002387"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:06:01.215899" elapsed="0.384427"/>
+</test>
+<status status="PASS" start="2026-02-05T09:06:00.682845" elapsed="0.918597"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:06:00.618297" elapsed="0.987741"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Oauth1" id="s1-s1" pass="1" fail="0" skip="0">Suites.Oauth1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

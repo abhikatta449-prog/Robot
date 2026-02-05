@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:04:17.779868" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="DDttest" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\DDttest.robot">
+<kw name="Open Browser To Login Page" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:04:19.868574" level="INFO">Opening browser 'chrome' to base url 'https://practicetestautomation.com/practice-test-login/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-05T09:04:19.867529" elapsed="2.730655"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-05T09:04:22.598798" elapsed="0.089181"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:04:19.865161" elapsed="2.823217"/>
+</kw>
+<test id="s1-s1-t1" name="Valid Login" line="16">
+<status status="FAIL" start="2026-02-05T09:04:22.688699" elapsed="0.004588">Test cannot be empty.</status>
+</test>
+<test id="s1-s1-t2" name="Invalid Password" line="17">
+<status status="FAIL" start="2026-02-05T09:04:22.694753" elapsed="0.009509">Test cannot be empty.</status>
+</test>
+<test id="s1-s1-t3" name="Invalid Username" line="18">
+<status status="FAIL" start="2026-02-05T09:04:22.706683" elapsed="0.002358">Test cannot be empty.</status>
+</test>
+<test id="s1-s1-t4" name="Both Invalid" line="19">
+<status status="FAIL" start="2026-02-05T09:04:22.709801" elapsed="0.002033">Test cannot be empty.</status>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-05T09:04:22.713759" elapsed="2.398330"/>
+</kw>
+<status status="FAIL" start="2026-02-05T09:04:17.875669" elapsed="7.236684"/>
+</suite>
+<status status="FAIL" start="2026-02-05T09:04:17.827751" elapsed="7.287303"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="4" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="0" fail="4" skip="0">Suites</stat>
+<stat name="DDttest" id="s1-s1" pass="0" fail="4" skip="0">Suites.DDttest</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-02-05T09:04:19.856188" level="ERROR">[ DataDriver ] Error in robot file:
+  File "C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\DDttest.robot", line 0</msg>
+<msg time="2026-02-05T09:04:19.856642" level="ERROR">In source file:
+  File "C:/Users/Abhilsh/Downloads/login_data.xlsx", line 0</msg>
+<msg time="2026-02-05T09:04:19.863576" level="ERROR">Calling method '_start_suite' of listener 'DataDriver' failed: ValueError: Unassigned requiered argument detected: ${username}.</msg>
+</errors>
+</robot>

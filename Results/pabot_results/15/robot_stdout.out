@@ -1,0 +1,19 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.Multiplewindows                                                        
+==============================================================================
+Handle Multiple Windows                                               All windows: ['24DA6EBC1ED548C48748706FF3612EDB', '1CFA808E0DC74B0FD7FBDA77437D578E', '1DAE644352310EBD051CC2BAFF232984', 'C6D3965237B97F7D4D5F96F9079A9B24']
+Text in window 1: New Window
+Text in window 2: New Window
+Text in window 3: New Window
+Text in original window: Opening a new window
+| PASS |
+------------------------------------------------------------------------------
+Suites.Multiplewindows                                                | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Suites                                                                | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\15\output.xml

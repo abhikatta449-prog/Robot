@@ -1,0 +1,61 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.GetAlllinks                                                            
+==============================================================================
+GetAlllinksTest                                                       Total links found: 46
+Text:  | URL: https://github.com/tourdedave/the-internet
+Text: A/B Testing | URL: https://the-internet.herokuapp.com/abtest
+Text: Add/Remove Elements | URL: https://the-internet.herokuapp.com/add_remove_elements/
+Text: Basic Auth | URL: https://the-internet.herokuapp.com/basic_auth
+Text: Broken Images | URL: https://the-internet.herokuapp.com/broken_images
+Text: Challenging DOM | URL: https://the-internet.herokuapp.com/challenging_dom
+Text: Checkboxes | URL: https://the-internet.herokuapp.com/checkboxes
+Text: Context Menu | URL: https://the-internet.herokuapp.com/context_menu
+Text: Digest Authentication | URL: https://the-internet.herokuapp.com/digest_auth
+Text: Disappearing Elements | URL: https://the-internet.herokuapp.com/disappearing_elements
+Text: Drag and Drop | URL: https://the-internet.herokuapp.com/drag_and_drop
+Text: Dropdown | URL: https://the-internet.herokuapp.com/dropdown
+Text: Dynamic Content | URL: https://the-internet.herokuapp.com/dynamic_content
+Text: Dynamic Controls | URL: https://the-internet.herokuapp.com/dynamic_controls
+Text: Dynamic Loading | URL: https://the-internet.herokuapp.com/dynamic_loading
+Text: Entry Ad | URL: https://the-internet.herokuapp.com/entry_ad
+Text: Exit Intent | URL: https://the-internet.herokuapp.com/exit_intent
+Text: File Download | URL: https://the-internet.herokuapp.com/download
+Text: File Upload | URL: https://the-internet.herokuapp.com/upload
+Text: Floating Menu | URL: https://the-internet.herokuapp.com/floating_menu
+Text: Forgot Password | URL: https://the-internet.herokuapp.com/forgot_password
+Text: Form Authentication | URL: https://the-internet.herokuapp.com/login
+Text: Frames | URL: https://the-internet.herokuapp.com/frames
+Text: Geolocation | URL: https://the-internet.herokuapp.com/geolocation
+Text: Horizontal Slider | URL: https://the-internet.herokuapp.com/horizontal_slider
+Text: Hovers | URL: https://the-internet.herokuapp.com/hovers
+Text: Infinite Scroll | URL: https://the-internet.herokuapp.com/infinite_scroll
+Text: Inputs | URL: https://the-internet.herokuapp.com/inputs
+Text: JQuery UI Menus | URL: https://the-internet.herokuapp.com/jqueryui/menu
+Text: JavaScript Alerts | URL: https://the-internet.herokuapp.com/javascript_alerts
+Text: JavaScript onload event error | URL: https://the-internet.herokuapp.com/javascript_error
+Text: Key Presses | URL: https://the-internet.herokuapp.com/key_presses
+Text: Large & Deep DOM | URL: https://the-internet.herokuapp.com/large
+Text: Multiple Windows | URL: https://the-internet.herokuapp.com/windows
+Text: Nested Frames | URL: https://the-internet.herokuapp.com/nested_frames
+Text: Notification Messages | URL: https://the-internet.herokuapp.com/notification_message
+Text: Redirect Link | URL: https://the-internet.herokuapp.com/redirector
+Text: Secure File Download | URL: https://the-internet.herokuapp.com/download_secure
+Text: Shadow DOM | URL: https://the-internet.herokuapp.com/shadowdom
+Text: Shifting Content | URL: https://the-internet.herokuapp.com/shifting_content
+Text: Slow Resources | URL: https://the-internet.herokuapp.com/slow
+Text: Sortable Data Tables | URL: https://the-internet.herokuapp.com/tables
+Text: Status Codes | URL: https://the-internet.herokuapp.com/status_codes
+Text: Typos | URL: https://the-internet.herokuapp.com/typos
+Text: WYSIWYG Editor | URL: https://the-internet.herokuapp.com/tinymce
+Text: Elemental Selenium | URL: http://elementalselenium.com/
+| PASS |
+------------------------------------------------------------------------------
+Suites.GetAlllinks                                                    | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Suites                                                                | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\9\output.xml

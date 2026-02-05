@@ -1,0 +1,9 @@
+2026-02-05 09:04:24,638 - RPA.core.certificates - INFO - Truststore not in use, HTTPS traffic validated against `certifi` package. (requires Python 3.10.12 and 'pip' 23.2.1 at minimum)
+[ WARN ] Keyword 'BuiltIn.Run Keyword Unless' is deprecated. 
+[ WARN ] Keyword 'BuiltIn.Run Keyword Unless' is deprecated. 
+[ WARN ] Keyword 'BuiltIn.Run Keyword Unless' is deprecated. 
+[ WARN ] Keyword 'BuiltIn.Run Keyword Unless' is deprecated. 
+[ WARN ] Keyword 'BuiltIn.Run Keyword Unless' is deprecated. 
+[ WARN ] Keyword 'BuiltIn.Run Keyword Unless' is deprecated. 
+[ WARN ] Keyword 'BuiltIn.Run Keyword Unless' is deprecated. 
+[ WARN ] Keyword 'BuiltIn.Run Keyword Unless' is deprecated. 

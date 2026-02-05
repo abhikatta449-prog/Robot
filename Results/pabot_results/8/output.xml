@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:04:39.777673" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Exceltest" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\exceltest.robot">
+<test id="s1-s1-t1" name="Data Driven Login Test" line="10">
+<kw name="Load Excel" owner="ExcelLibrary">
+<msg time="2026-02-05T09:04:41.655213" level="FAIL">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/Testdata.xlsx'</msg>
+<arg>${EXCEL FILE}</arg>
+<arg>Sheet1</arg>
+<status status="FAIL" start="2026-02-05T09:04:41.653878" elapsed="0.007503">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/Testdata.xlsx'</status>
+</kw>
+<kw name="Get All Data" owner="ExcelLibrary">
+<var>${test_data}</var>
+<doc>Returns list of dictionaries (row data) with keys as headers.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.662203" elapsed="0.000328"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Log" owner="BuiltIn">
+<arg>\n--- Starting test for username='${row['username']}' and password='${row['password']}' ---</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.664002" elapsed="0.000276"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.664650" elapsed="0.000265"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.665216" elapsed="0.000293"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Inputting username and password...</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.665798" elapsed="0.000254"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>${row['username']}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.666346" elapsed="0.000300"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>${row['password']}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.666995" elapsed="0.000253"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Clicking login button...</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.668238" elapsed="0.000373"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<arg>css=button[type="submit"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.668916" elapsed="0.000262"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>css=div.flash</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.669487" elapsed="0.000256"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<var>${login_success}</var>
+<arg>Page Should Contain Element</arg>
+<arg>css=.flash.success</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.670055" elapsed="0.000252"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Login success status: ${login_success}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.670592" elapsed="0.000238"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${expected}</var>
+<arg>${row['Expected result']}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.671102" elapsed="0.000361"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${expected}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.671759" elapsed="0.000253"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${expected}' == 'validlogin' and ${login_success}</arg>
+<arg>Log</arg>
+<arg>✅ Login passed for ${row['username']}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.672312" elapsed="0.000254"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${expected}' == 'validlogin' and not ${login_success}</arg>
+<arg>Fail</arg>
+<arg>❌ Login failed unexpectedly for ${row['username']}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.672848" elapsed="0.000231"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${expected}' == 'invalid' and not ${login_success}</arg>
+<arg>Log</arg>
+<arg>✅ Invalid login correctly failed for ${row['username']}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.673356" elapsed="0.000281"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${expected}' == 'invalid' and ${login_success}</arg>
+<arg>Fail</arg>
+<arg>❌ Invalid login unexpectedly succeeded for ${row['username']}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.673965" elapsed="0.000253"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Closing browser for this iteration...</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.674502" elapsed="0.000243"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-02-05T09:04:41.675042" elapsed="0.000246"/>
+</kw>
+<var name="${row}"/>
+<status status="NOT RUN" start="2026-02-05T09:04:41.663520" elapsed="0.012702"/>
+</iter>
+<var>${row}</var>
+<value>@{test_data}</value>
+<status status="NOT RUN" start="2026-02-05T09:04:41.662781" elapsed="0.013694"/>
+</for>
+<status status="FAIL" start="2026-02-05T09:04:41.650674" elapsed="0.026369">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/Testdata.xlsx'</status>
+</test>
+<status status="FAIL" start="2026-02-05T09:04:39.962113" elapsed="1.716637"/>
+</suite>
+<status status="FAIL" start="2026-02-05T09:04:39.835028" elapsed="1.845283"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="0" fail="1" skip="0">Suites</stat>
+<stat name="Exceltest" id="s1-s1" pass="0" fail="1" skip="0">Suites.Exceltest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

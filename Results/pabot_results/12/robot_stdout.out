@@ -1,0 +1,17 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.Handlemultiplewindow                                                   
+==============================================================================
+Handle Multiple Windows :: Open a new window, switch between windo... All windows: ['897DCD7A0D883868D8DFC4F9D5D91185', '12EB79B461C7A71EAD4737234D9244FE']
+Text in new window: New Window
+Text in original window: Opening a new window
+| PASS |
+------------------------------------------------------------------------------
+Suites.Handlemultiplewindow                                           | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Suites                                                                | PASS |
+1 test, 1 passed, 0 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\12\output.xml

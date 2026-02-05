@@ -1,0 +1,25 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.Exceltest                                                              
+==============================================================================
+Data Driven Login Test                                                  
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\exceltest.robot:10
+    T:  Data Driven Login Test    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\exceltest.robot:11
+      Load Excel    ${EXCEL FILE}    Sheet1
+      |  ${EXCEL FILE} = ../testdata/Testdata.xlsx (str)
+______________________________________________________________________________
+| FAIL |
+FileNotFoundError: [Errno 2] No such file or directory: '../testdata/Testdata.xlsx'
+------------------------------------------------------------------------------
+Suites.Exceltest                                                      | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Suites                                                                | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\8\output.xml

@@ -1,0 +1,5 @@
+[ ERROR ] [ DataDriver ] Error in robot file:
+  File "C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\LoginTest.robot", line 0
+[ ERROR ] In source file:
+  File "C:/Users/Abhilsh/Downloads/robot_ddt_datadriver/testdata/data.csv", line 0
+[ ERROR ] Calling method '_start_suite' of listener 'DataDriver' failed: AttributeError: No "Test Template" keyword found for first test case.

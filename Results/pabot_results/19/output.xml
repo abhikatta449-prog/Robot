@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:06:03.720128" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Request" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\request.robot">
+<test id="s1-s1-t1" name="Basic Auth test with httpbin (final)" line="5">
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-05T09:06:04.296318" level="INFO">${b64} = dXNlcjpwYXNzd2Q=</msg>
+<var>${b64}</var>
+<arg>__import__('base64').b64encode(b"user:passwd").decode("utf-8")</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-05T09:06:04.294177" elapsed="0.002247"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-05T09:06:04.298105" level="INFO">&amp;{headers} = { Authorization=Basic dXNlcjpwYXNzd2Q= }</msg>
+<var>&amp;{headers}</var>
+<arg>Authorization=Basic ${b64}</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-05T09:06:04.296798" elapsed="0.001388"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:06:04.299138" level="INFO">Creating Session using : alias=auth_sess, url=https://httpbin.org, headers={'Authorization': 'Basic dXNlcjpwYXNzd2Q='},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>auth_sess</arg>
+<arg>https://httpbin.org</arg>
+<arg>headers=${headers}</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-05T09:06:04.298458" elapsed="0.001056"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-02-05T09:06:04.717906" level="INFO">GET Request : url=https://httpbin.org/basic-auth/user/passwd 
+ path_url=/basic-auth/user/passwd 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Authorization': 'Basic dXNlcjpwYXNzd2Q='} 
+ body=None 
+ </msg>
+<msg time="2026-02-05T09:06:04.718300" level="INFO">GET Response : url=https://httpbin.org/basic-auth/user/passwd 
+ status=200, reason=OK 
+ headers={'Date': 'Thu, 05 Feb 2026 14:06:04 GMT', 'Content-Type': 'application/json', 'Content-Length': '47', 'Connection': 'keep-alive', 'Server': 'gunicorn/19.9.0', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Credentials': 'true'} 
+ body={
+  "authenticated": true, 
+  "user": "user"
+}
+ 
+ </msg>
+<msg time="2026-02-05T09:06:04.718438" level="INFO">C:\Users\Abhilsh\AppData\Local\Programs\Python\Python313\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'httpbin.org'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(</msg>
+<msg time="2026-02-05T09:06:04.719171" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<var>${resp}</var>
+<arg>auth_sess</arg>
+<arg>/basic-auth/user/passwd</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-05T09:06:04.299761" elapsed="0.419487"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-05T09:06:04.721133" level="INFO">{
+  "authenticated": true, 
+  "user": "user"
+}
+</msg>
+<arg>${resp.text}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-05T09:06:04.719564" elapsed="0.001966"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-05T09:06:04.723611" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${resp.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-02-05T09:06:04.721939" elapsed="0.001838"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:06:04.292524" elapsed="0.431523"/>
+</test>
+<status status="PASS" start="2026-02-05T09:06:03.807727" elapsed="0.917088"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:06:03.763212" elapsed="0.964167"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Request" id="s1-s1" pass="1" fail="0" skip="0">Suites.Request</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,25 @@
+==============================================================================
+Suites                                                                        
+==============================================================================
+Suites.Newlogin                                                               
+==============================================================================
+Login With CSV Data                                                     
+  Traceback (most recent call last):
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\newlogin.robot:11
+    T:  Login With CSV Data    
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    File  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\newlogin.robot:12
+      Read Csv File    ${CSV_FILE}
+      |  ${CSV_FILE} = ../testdata/data1.csv (str)
+______________________________________________________________________________
+| FAIL |
+FileNotFoundError: [Errno 2] No such file or directory: '../testdata/data1.csv'
+------------------------------------------------------------------------------
+Suites.Newlogin                                                       | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Suites                                                                | FAIL |
+1 test, 0 passed, 1 failed
+==============================================================================
+Output:  C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\Results\pabot_results\16\output.xml

@@ -1,0 +1,38 @@
+--name Suites
+--suite Suites.Datetest
+--variable CALLER_ID:e0ab05092bb84a5496ef14b8677a7477
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:0
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:2
+--variable PABOTQUEUEINDEX:6
+--variable PABOTLASTLEVEL:Suites.Datetest
+--outputdir Results\pabot_results\6
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--consolecolors off
+--consolemarkers off
+tests\Bearertoken.robot
+tests\DDttest.robot
+tests\Datetest.robot
+tests\GetAlllinks.robot
+tests\Handlealert.robot
+tests\Handlemultiplewindow.robot
+tests\LoginTest.robot
+tests\Tdd.robot
+tests\badicauth.robot
+tests\bearertoken1.robot
+tests\database.robot
+tests\datadriven.robot
+tests\demo.robot
+tests\exceltest.robot
+tests\gtest.robot
+tests\jsontest.robot
+tests\multiplewindows.robot
+tests\newlogin.robot
+tests\oath2.robot
+tests\oauth1.robot
+tests\request.robot
+tests\scrolltowindow.robot

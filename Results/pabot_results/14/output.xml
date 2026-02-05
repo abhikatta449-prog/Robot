@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:05:47.003535" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="LoginTest" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\LoginTest.robot">
+<kw name="Setup Browser" type="SETUP">
+<msg time="2026-02-05T09:05:47.617634" level="FAIL">No keyword with name 'Setup Browser' found.</msg>
+<status status="FAIL" start="2026-02-05T09:05:47.617131" elapsed="0.000711">No keyword with name 'Setup Browser' found.</status>
+</kw>
+<test id="s1-s1-t1" name="Login Test" line="15">
+<status status="FAIL" start="2026-02-05T09:05:47.618418" elapsed="0.002547">Parent suite setup failed:
+No keyword with name 'Setup Browser' found.</status>
+</test>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-05T09:05:47.622426" elapsed="0.000800"/>
+</kw>
+<status status="FAIL" start="2026-02-05T09:05:47.115175" elapsed="0.508213">Suite setup failed:
+No keyword with name 'Setup Browser' found.</status>
+</suite>
+<status status="FAIL" start="2026-02-05T09:05:47.045144" elapsed="0.579472"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="0" fail="1" skip="0">Suites</stat>
+<stat name="LoginTest" id="s1-s1" pass="0" fail="1" skip="0">Suites.LoginTest</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-02-05T09:05:47.546961" level="ERROR">[ DataDriver ] Error in robot file:
+  File "C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\LoginTest.robot", line 0</msg>
+<msg time="2026-02-05T09:05:47.547428" level="ERROR">In source file:
+  File "C:/Users/Abhilsh/Downloads/robot_ddt_datadriver/testdata/data.csv", line 0</msg>
+<msg time="2026-02-05T09:05:47.612700" level="ERROR">Calling method '_start_suite' of listener 'DataDriver' failed: AttributeError: No "Test Template" keyword found for first test case.</msg>
+</errors>
+</robot>

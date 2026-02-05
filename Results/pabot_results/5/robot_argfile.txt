@@ -1,0 +1,38 @@
+--name Suites
+--suite Suites.Datadriven
+--variable CALLER_ID:c77bdb2ef2b84261a459ed2a4a896fae
+--variable PABOTLIBURI:127.0.0.1:8270
+--variable PABOTEXECUTIONPOOLID:1
+--variable PABOTISLASTEXECUTIONINPOOL:0
+--variable PABOTNUMBEROFPROCESSES:2
+--variable PABOTQUEUEINDEX:5
+--variable PABOTLASTLEVEL:Suites.Datadriven
+--outputdir Results\pabot_results\5
+--listener RobotStackTracer
+--log NONE
+--report NONE
+--xunit NONE
+--consolecolors off
+--consolemarkers off
+tests\Bearertoken.robot
+tests\DDttest.robot
+tests\Datetest.robot
+tests\GetAlllinks.robot
+tests\Handlealert.robot
+tests\Handlemultiplewindow.robot
+tests\LoginTest.robot
+tests\Tdd.robot
+tests\badicauth.robot
+tests\bearertoken1.robot
+tests\database.robot
+tests\datadriven.robot
+tests\demo.robot
+tests\exceltest.robot
+tests\gtest.robot
+tests\jsontest.robot
+tests\multiplewindows.robot
+tests\newlogin.robot
+tests\oath2.robot
+tests\oauth1.robot
+tests\request.robot
+tests\scrolltowindow.robot

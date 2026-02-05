@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:04:30.686721" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Datetest" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\Datetest.robot">
+<test id="s1-s1-t1" name="Future Date" line="5">
+<kw name="Get Future Date" owner="DateLibrary">
+<msg time="2026-02-05T09:04:30.792466" level="INFO">${date} = 2026-02-10</msg>
+<var>${date}</var>
+<arg>5</arg>
+<status status="PASS" start="2026-02-05T09:04:30.791372" elapsed="0.001219"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-05T09:04:30.794243" level="INFO">2026-02-10</msg>
+<arg>${date}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-05T09:04:30.793068" elapsed="0.001360"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:04:30.789281" elapsed="0.005796"/>
+</test>
+<status status="PASS" start="2026-02-05T09:04:30.780275" elapsed="0.015776"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:04:30.730437" elapsed="0.067570"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Datetest" id="s1-s1" pass="1" fail="0" skip="0">Suites.Datetest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,26 @@
+datasources:0b27dd82db9c75087e03c190f0c660934576a6c3
+commandlineoptions:9f8598a690c7367accf83ead504756ddd374acc9
+suitesfrom:no-suites-from-option
+file:7f8437321ab76b6de11fa6a177eef0b508b20b27
+--suite Suites.Badicauth
+--suite Suites.Bearertoken
+--suite Suites.Bearertoken1
+--suite Suites.DDttest
+--suite Suites.Database
+--suite Suites.Datadriven
+--suite Suites.Datetest
+--suite Suites.Demo
+--suite Suites.Exceltest
+--suite Suites.GetAlllinks
+--suite Suites.Gtest
+--suite Suites.Handlealert
+--suite Suites.Handlemultiplewindow
+--suite Suites.Jsontest
+--suite Suites.LoginTest
+--suite Suites.Multiplewindows
+--suite Suites.Newlogin
+--suite Suites.Oath2
+--suite Suites.Oauth1
+--suite Suites.Request
+--suite Suites.Scrolltowindow
+--suite Suites.Tdd

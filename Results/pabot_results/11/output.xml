@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:05:25.363757" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Handlealert" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\Handlealert.robot">
+<test id="s1-s1-t1" name="Handle JS Alert" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:25.894709" level="INFO">Opening browser 'chrome' to base url 'https://the-internet.herokuapp.com/javascript_alerts'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-05T09:05:25.893471" elapsed="2.559154"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-05T09:05:28.453626" elapsed="0.096774"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:29.260360" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="../../../tests/screenshots/tc.png"&gt;&lt;img src="../../../tests/screenshots/tc.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>C:/Users/Abhilsh/Downloads/robot_ddt_datadriver/tests/screenshots/tc.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-02-05T09:05:28.551279" elapsed="0.709501"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:29.269282" level="INFO">Clicking element 'xpath=//button[normalize-space()='Click for JS Alert']'.</msg>
+<arg>xpath=//button[normalize-space()='Click for JS Alert']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-05T09:05:29.264532" elapsed="1.131226"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:05:30.398313" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<msg time="2026-02-05T09:05:30.619838" level="INFO">${alert_text} = I am a JS Alert</msg>
+<var>${alert_text}</var>
+<arg>action=accept</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2026-02-05T09:05:30.397299" elapsed="0.222682"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Alert text: ${alert_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:05:30.620452" elapsed="0.003775"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-05T09:05:30.697361" elapsed="3.382341"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:05:25.889584" elapsed="8.190666"/>
+</test>
+<status status="PASS" start="2026-02-05T09:05:25.481568" elapsed="8.599906"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:05:25.414830" elapsed="8.804674"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="1" fail="0" skip="0">Suites</stat>
+<stat name="Handlealert" id="s1-s1" pass="1" fail="0" skip="0">Suites.Handlealert</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

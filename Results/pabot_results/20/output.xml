@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:06:09.228028" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Scrolltowindow" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\scrolltowindow.robot">
+<test id="s1-s1-t1" name="Scroll To Bottom Using JavaScript" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:06:09.795854" level="INFO">Opening browser 'chrome' to base url 'https://www.facebook.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-05T09:06:09.791236" elapsed="3.581307"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-05T09:06:13.373251" elapsed="0.091212"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:06:13.475313" level="INFO">Executing JavaScript:
+window.scrollTo(0, document.body.scrollHeight)
+Without any arguments.</msg>
+<arg>window.scrollTo(0, document.body.scrollHeight)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-02-05T09:06:13.465573" elapsed="0.040035"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-02-05T09:06:13.507716" level="INFO">Executing JavaScript:
+window.scrollTo(0, -document.body.scrollHeight)
+Without any arguments.</msg>
+<arg>window.scrollTo(0, -document.body.scrollHeight)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-02-05T09:06:13.506103" elapsed="0.039700"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-05T09:06:15.619312" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-05T09:06:13.546679" elapsed="2.072919"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:06:09.783499" elapsed="5.892881"/>
+</test>
+<test id="s1-s1-t2" name="For loop" line="19">
+<for flavor="IN RANGE">
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:15.988986" elapsed="0.040188"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-02-05T09:06:15.872465" elapsed="0.156999"/>
+</iter>
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.030528" elapsed="0.024792"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-02-05T09:06:16.029936" elapsed="0.025644"/>
+</iter>
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.056755" elapsed="0.019755"/>
+</kw>
+<var name="${i}">3</var>
+<status status="PASS" start="2026-02-05T09:06:16.056043" elapsed="0.020688"/>
+</iter>
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.077689" elapsed="0.019257"/>
+</kw>
+<var name="${i}">4</var>
+<status status="PASS" start="2026-02-05T09:06:16.077134" elapsed="0.020091"/>
+</iter>
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.098231" elapsed="0.001086"/>
+</kw>
+<var name="${i}">5</var>
+<status status="PASS" start="2026-02-05T09:06:16.097655" elapsed="0.001814"/>
+</iter>
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.100159" elapsed="0.021929"/>
+</kw>
+<var name="${i}">6</var>
+<status status="PASS" start="2026-02-05T09:06:16.099741" elapsed="0.022558"/>
+</iter>
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.123153" elapsed="0.027585"/>
+</kw>
+<var name="${i}">7</var>
+<status status="PASS" start="2026-02-05T09:06:16.122636" elapsed="0.028301"/>
+</iter>
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.165019" elapsed="0.001241"/>
+</kw>
+<var name="${i}">8</var>
+<status status="PASS" start="2026-02-05T09:06:16.151280" elapsed="0.024684"/>
+</iter>
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${i}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.184290" elapsed="0.004272"/>
+</kw>
+<var name="${i}">9</var>
+<status status="PASS" start="2026-02-05T09:06:16.179928" elapsed="0.008871"/>
+</iter>
+<var>${i}</var>
+<value>1</value>
+<value>10</value>
+<status status="PASS" start="2026-02-05T09:06:15.870989" elapsed="0.318001"/>
+</for>
+<status status="PASS" start="2026-02-05T09:06:15.677337" elapsed="0.512114"/>
+</test>
+<test id="s1-s1-t3" name="For loop with List" line="24">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-02-05T09:06:16.197966" level="INFO">@{items} = [ 1 3 4 ]</msg>
+<var>@{items}</var>
+<arg>1 3 4</arg>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.192757" elapsed="0.006181"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${item}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.231205" elapsed="0.172937"/>
+</kw>
+<var name="${item}">1 3 4</var>
+<status status="PASS" start="2026-02-05T09:06:16.230614" elapsed="0.173853"/>
+</iter>
+<var>${item}</var>
+<value>@{items}</value>
+<status status="PASS" start="2026-02-05T09:06:16.199295" elapsed="0.312458"/>
+</for>
+<status status="PASS" start="2026-02-05T09:06:16.191933" elapsed="0.320171"/>
+</test>
+<test id="s1-s1-t4" name="For loop with List Strings" line="29">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-02-05T09:06:16.530681" level="INFO">@{items} = [ A | Add Library Components ]</msg>
+<var>@{items}</var>
+<arg>A</arg>
+<arg>Add Library Components</arg>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.513153" elapsed="0.017691"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n${item}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.550239" elapsed="0.006338"/>
+</kw>
+<kw name="Exit For Loop If" owner="BuiltIn">
+<msg time="2026-02-05T09:06:16.578706" level="INFO">Exiting for loop altogether.</msg>
+<arg>'${item}' == 'A'</arg>
+<doc>Stops executing the enclosing FOR loop if the ``condition`` is true.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.558247" elapsed="0.020743"/>
+</kw>
+<var name="${item}">A</var>
+<status status="PASS" start="2026-02-05T09:06:16.545679" elapsed="0.033530"/>
+</iter>
+<var>${item}</var>
+<value>@{items}</value>
+<status status="PASS" start="2026-02-05T09:06:16.531154" elapsed="0.048242"/>
+</for>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-02-05T09:06:16.579823" elapsed="8.454811"/>
+</kw>
+<status status="PASS" start="2026-02-05T09:06:16.512572" elapsed="8.522518"/>
+</test>
+<status status="PASS" start="2026-02-05T09:06:09.347903" elapsed="15.688208"/>
+</suite>
+<status status="PASS" start="2026-02-05T09:06:09.282823" elapsed="15.768468"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="4" fail="0" skip="0">Suites</stat>
+<stat name="Scrolltowindow" id="s1-s1" pass="4" fail="0" skip="0">Suites.Scrolltowindow</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

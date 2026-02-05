@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.13.3 on win32)" generated="2026-02-05T09:05:45.571106" rpa="false" schemaversion="5">
+<suite id="s1" name="Suites">
+<suite id="s1-s1" name="Jsontest" source="C:\Users\Abhilsh\Downloads\robot_ddt_datadriver\tests\jsontest.robot">
+<test id="s1-s1-t1" name="Read JSON File" line="5">
+<kw name="Get Value From Json File" owner="JsonLibrary">
+<msg time="2026-02-05T09:05:45.701807" level="FAIL">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/user.json'</msg>
+<var>${name}</var>
+<arg>../testdata/user.json</arg>
+<arg>name</arg>
+<status status="FAIL" start="2026-02-05T09:05:45.700687" elapsed="0.002730">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/user.json'</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${name}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:45.703990" elapsed="0.000295"/>
+</kw>
+<status status="FAIL" start="2026-02-05T09:05:45.699026" elapsed="0.005712">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/user.json'</status>
+</test>
+<test id="s1-s1-t2" name="Read Nested JSON From File" line="9">
+<kw name="Get Nested Value From Json File" owner="JsonLibrary">
+<msg time="2026-02-05T09:05:45.708676" level="FAIL">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/user.json'</msg>
+<var>${city}</var>
+<arg>../testdata/user.json</arg>
+<status status="FAIL" start="2026-02-05T09:05:45.707599" elapsed="0.010177">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/user.json'</status>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>${city}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-02-05T09:05:45.718322" elapsed="0.000400"/>
+</kw>
+<status status="FAIL" start="2026-02-05T09:05:45.706584" elapsed="0.012654">FileNotFoundError: [Errno 2] No such file or directory: '../testdata/user.json'</status>
+</test>
+<status status="FAIL" start="2026-02-05T09:05:45.690065" elapsed="0.030028"/>
+</suite>
+<status status="FAIL" start="2026-02-05T09:05:45.636123" elapsed="0.085147"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Suites" id="s1" pass="0" fail="2" skip="0">Suites</stat>
+<stat name="Jsontest" id="s1-s1" pass="0" fail="2" skip="0">Suites.Jsontest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
